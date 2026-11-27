@@ -6,6 +6,24 @@
 
 #include "UWB.hpp"
 
+typedef struct phActiveRoundsConfig
+{
+    uint8_t roundIndex; // Index of the active round
+    uint8_t rangingRole; // Device role in the given round
+    uint8_t noofResponders; // No. of responders. Range 1 to 8
+    uint8_t *responderMacAddressList; // Responder MAC adresses
+    uint8_t responderSlotScheduling; // 0x00: Implicit scheduling, 0x01: responder slots present, as defined in the array below
+    uint8_t *responderSlots; // Responder slot index assigned for responder transmissions
+
+} phActiveRoundsConfig_t;
+
+typedef struct phNotActivatedRounds
+{
+    uint8_t noOfIndex;
+    uint8_t indexList[MAX_NO_OF_ACTIVE_RANGING_ROUND];
+
+} phNotActivatedRounds_t;
+
 class UWBActiveRounds {
 private:
     phActiveRoundsConfig_t *configs;
