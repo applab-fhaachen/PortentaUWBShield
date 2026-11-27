@@ -13,4 +13,7 @@
 #include "uwbapps/UWBUltdoaSyncAnchor.hpp"
 #include "uwbapps/UWBInbandDataRx.hpp"
 #include "uwbapps/UWBInbandDataTx.hpp"
+#include "uwbapps/UWBDltdoaInitiator.hpp"
+#include "uwbapps/UWBDltdoaResponder.hpp"
+#include "uwbapps/UWBDltdoaTag.hpp"
 #endif
